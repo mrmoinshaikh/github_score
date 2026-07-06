@@ -1,0 +1,16 @@
+{
+  "name": "github-profile-analyzer",
+  "version": "1.0.0",
+  "description": "A portfolio-ready web application that retrieves and displays useful statistics about a GitHub profile.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
